@@ -202,10 +202,6 @@ npm run build
 npm run lint
 ```
 
-## Screenshots and demo
-
-> Screenshot gallery and hosted demo link: add these here when available.
-
 ## Design, security, and limitations
 
 The app uses a relational Project → User Story → Task hierarchy and SQLite to
