@@ -4,6 +4,12 @@ AgileFlow is a small-team agile project management application built as the
 KPIT Technologies Full-Stack Internship Assignment. It provides project,
 story, task, team, dashboard, Kanban, and asynchronous report workflows using
 real SQLite-backed API data.
+## Project Demo
+
+[**Click here to download and watch the AgileFlow demo video (MP4)**](Demo.mp4)
+
+The video demonstrates the application workflow, features, and task management.
+
 
 ## Features
 
