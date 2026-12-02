@@ -1,0 +1,45 @@
+# Python environments, bytecode, and test artifacts
+.venv/
+venv/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node/Vite generated files
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+
+# Local environment settings and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Local databases and generated report artifacts
+*.sqlite
+*.sqlite3
+*.db
+*-journal
+*-wal
+*-shm
+/backend/instance/
+/backend/instance/reports/
+
+# Temporary/editor files and logs
+*.tmp
+*.temp
+*.swp
+*.swo
+*.log
+.DS_Store
+Thumbs.db
