@@ -209,21 +209,4 @@ need a different database/queue design.
 - The task collection supports `mine=true` and project/status/assignee
   filtering so personal views do not aggregate every project in the browser.
 
-## AI usage disclosure
 
-GitHub Copilot was used as a development assistant for code implementation,
-refinement, and documentation. Generated suggestions were reviewed, and
-behavior was checked with the project's tests and runtime verification. The
-maintainers are responsible for reviewing and validating the final work.
-
-## Future improvements
-
-- Add email delivery for invitations, account verification, and password
-  recovery.
-- Add pagination and more granular notification preferences.
-- Add automated frontend component/end-to-end tests and accessibility checks.
-- Harden CSV export against spreadsheet formula injection.
-- Add report retention/cleanup, richer job observability, backoff policy, and
-  a heartbeat/lease mechanism if worker load increases.
-- Move to a server database and dedicated queue only if concurrency and
-  deployment scale require them.
