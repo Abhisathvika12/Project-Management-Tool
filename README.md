@@ -221,8 +221,17 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for further security
 considerations, design decisions, AI usage disclosure, and future
 improvements. See [docs/DATABASE.md](docs/DATABASE.md) for the actual schema.
 
-## AI usage
+## AI Usage
 
-GitHub Copilot was used as a development assistant for implementation and
-documentation work. The project code and outputs were reviewed and tested;
-the maintainers remain responsible for the final submission and any changes.
+GitHub Copilot was used as a development assistant for coding suggestions and debugging. AI-generated suggestions were reviewed and tested during development. The final implementation and submission remain my responsibility.
+
+## What I Would Improve or Build Next
+
+With more time, I would:
+
+- Add more automated frontend and backend tests
+- Add email notifications for invitations and task assignments
+- Improve report customization and analytics
+- Add password reset and stronger account management
+- Deploy the application to a production environment
+- Further improve the user interface and accessibility
